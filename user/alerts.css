@@ -1,0 +1,35 @@
+.alert-section {
+  width: 80%;
+  margin: 40px auto;
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.alert-section h2 {
+  color: #c2185b;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  border: 1px solid #f8bbd0;
+}
+
+thead {
+  background-color: #f8bbd0;
+  color: #880e4f;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #f8bbd0;
+}
+
+tbody tr:hover {
+  background-color: #ffe4ec;
+}

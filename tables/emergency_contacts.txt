@@ -1,0 +1,8 @@
+CREATE TABLE `emergency_contacts` (
+  `user_id` int(11) PRIMARY KEY,
+  `id` int(11) NOT NULL,
+  `name` varchar(100) NOT NULL,
+  `relation` varchar(50) NOT NULL,
+  `email` varchar(100) NOT NULL,
+  `contact` varchar(20) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;

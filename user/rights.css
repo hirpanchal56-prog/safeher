@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #ffc8da;
+  color: black;
+}
+
+header {
+  background: black;
+  color: white;
+  padding: 0px;
+  text-align: center;
+}
+
+.rights {
+  padding: 50px 50px;
+  text-align: center;
+  color: #c2185b;
+  font-size: 40px;
+}
+
+.rights h2 {
+  font-size: 5px;
+  font-weight: bold;
+  font-style: italic;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  font-size: 20px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #c2185b;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.btn:hover {
+  background: #c2185b;
+}
+
+/* Accordion Styles */
+.accordion {
+  max-width: 800px;
+  margin: auto;
+  text-align: left;
+}
+
+.accordion-item {
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.accordion-header {
+  background: #f9f9f9;
+  width: 100%;
+  text-align: left;
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  font-weight: bold;
+}
+
+.accordion-header:hover {
+  background: #f1f1f1;
+}
+
+.accordion-content {
+  display: none;
+  padding: 15px;
+  background: #fff;
+  font-size: 14px;
+  line-height: 1.6;
+}

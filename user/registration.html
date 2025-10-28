@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="register_body.css">
+</head>
+<body class="login-body"> <!-- Same background style -->
+
+  <div class="login-wrapper">
+    <form class="login-box" action="registration.php" method="POST">
+      <h2>REGISTER</h2>
+
+      <!-- Username -->
+      <div class="input-field">
+        <i class="fas fa-user"></i>
+        <input type="text" name="username" placeholder="Username" required>
+      </div>
+
+      <!-- Email -->
+      <div class="input-field">
+        <i class="fas fa-envelope"></i>
+        <input type="email" name="email" placeholder="Email" required>
+      </div>
+
+      <!-- Password -->
+      <div class="input-field">
+        <i class="fas fa-lock"></i>
+        <input type="password" name="password" placeholder="Password" required>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="input-field">
+        <i class="fas fa-lock"></i>
+        <input type="password" name="confirm_password" placeholder="Confirm Password" required>
+      </div>
+
+      <!-- Register Button -->
+      <button type="submit" class="login-btn">REGISTER</button>
+
+      <!-- Login link -->
+      <p style="text-align: center; margin-top: 15px; color: #c2185b; font-size: 14px;">
+        Already have an account? <a href="login.html" style="color: #ad0246; text-decoration: underline;">Login</a>
+      </p>
+    </form>
+  </div>
+
+</body>
+</html>
+

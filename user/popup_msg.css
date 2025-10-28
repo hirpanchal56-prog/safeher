@@ -1,0 +1,35 @@
+body {
+    background-color: #ffc8da;
+}
+
+.message {
+    font-family: Arial, sans-serif;
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 50px 10px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.success {
+    background-color: #fff0f5;
+    color: #c2185b;
+    border: 1px solid #f5c6cb;
+}
+
+.error {
+    background-color: #fff0f5;
+    color: #c2185b;
+    border: 1px solid #f5c6cb;
+}
+
+.message a {
+    text-decoration: none;
+    color: #cb0755;
+    font-weight: bold;
+}
+
+.message a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Emergency Contacts</title>
+  <link rel="stylesheet" href="emergency.css">
+</head>
+<body>
+  <div class="container">
+    <h2>EMERGENCY CONTACTS</h2>
+    <p>Save Your Trusted Contacts, In Emergency Your Contacts are just one CLICK away.</p>
+
+    <button class="btn" onclick="showForm()">CREATE CONTACT</button>
+
+    <br><br><a href="viewContact.php">View Saved Contacts</a>
+
+    <!-- Hidden form -->
+    <div class="form-section" id="form-section">
+      <h3>Add Contact</h3>
+      <form action="addContact.php" method="POST">
+
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br>
+
+        <label for="Numbers">Contact:</label><br>
+        <input type="number" id="Numbers" name="contact" required><br>
+    
+        <label for="relation">Relation:</label><br>
+        <select id="relation" name="relation">
+          <option>Mother</option>
+          <option>Father</option>
+          <option>Brother</option>
+          <option>Sister</option>
+          <option>Friend</option>
+          <option>Other</option>
+        </select><br>
+
+        <button type="submit" class="btn">CREATE</button>
+      </form>
+
+      <br>
+
+    </div>
+  </div>
+
+  <script>
+    function showForm() {
+      document.getElementById("form-section").style.display = "block";
+    }
+  </script>
+</body>
+</html>

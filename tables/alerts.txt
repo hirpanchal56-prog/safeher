@@ -1,0 +1,9 @@
+CREATE TABLE alerts (
+     alert_id INT AUTO_INCREMENT PRIMARY KEY, 
+     user_id INT NOT NULL, 
+     alert_type VARCHAR(100) NOT NULL,
+     alert_message TEXT,
+     alert_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP, 
+     FOREIGN KEY (user_id) REFERENCES users(user_id)
+     ON DELETE CASCADE ON UPDATE CASCADE 
+) ENGINE=InnoDB;
